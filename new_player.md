@@ -15,7 +15,20 @@
 ``` /players?email=testemail@gmail.com ```
 
 #### RESPONSE EXAMPLE
-``` new_player ```
+```
+{
+    "id": 33,
+    "email": "fran@mail.com",
+    "created_at": "2017-07-10T15:06:40.836Z",
+    "player_rank": "Visitor"
+}
+```
 
 #### ERRORS
-``` Listado de errores ```
+```json
+{
+    "email": [
+        "has already been taken"
+    ]
+}
+```
