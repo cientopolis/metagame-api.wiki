@@ -1,5 +1,5 @@
 ## List players
-> Finds players from Metagame. You can get the basic information different the players.
+> Lists all players of Metagame. You can get the basic information of the listed players.
 > You have different filters to find it: email or project.
 > The response is an array with the results of the filter. In case you don't send any parameter, you will get a full list of the players of Metagame.
 
