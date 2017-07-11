@@ -2,7 +2,10 @@
 > You can updte the player's information. You must provide a new email to update the player information.
 
 #### URL
-``` GET /players/:id ```
+
+``` PUT /players/:id ```
+or
+``` PATCH /players/:id ```
 
 #### REQUIRED PARAMETERS
 |Name|Value|Description|
