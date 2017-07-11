@@ -1,7 +1,7 @@
-## Find a player
-> Finds a player from Metagame. You can get the basic information about the player.
+## List players
+> Finds players from Metagame. You can get the basic information different the players.
 > You have different filters to find it: email or project.
-> The response is an array with the results of the filter.
+> The response is an array with the results of the filter. In case you don't send any parameter, you will get a full list of the players of Metagame.
 
 #### URL
 ``` GET /players ```
