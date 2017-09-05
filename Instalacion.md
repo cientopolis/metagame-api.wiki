@@ -10,5 +10,5 @@ Como complemento a Metagame-API se implementó un módulo visual llamado: Meta
 ## Instalación e integración en arquitectura Kafka (Instalación completa)
 En caso de que la arquitectura de la iniciativa de Ciencia Ciudadana se encuentre implementada bajo los lineamientos de Apache Kafka2, se implementó un módulo para la integración de Metagame en la arquitectura definida. Se recomienda para este tipo de instalación, instalar los tres módulos de Metagame definidos al final de esta página.
 
-Módulo instalación Metagame-API: [Metagame-API](Instalacion Metagame API) 
+Módulo instalación Metagame-API: [Metagame-API](https://github.com/cientopolis/metagame-api/wiki/Instalacion-Metagame-API) 
 
