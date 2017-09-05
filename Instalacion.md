@@ -14,6 +14,6 @@ En caso de que la arquitectura de la iniciativa de Ciencia Ciudadana se encuentr
 
 ## Módulos de instalación
 
-Módulo instalación Metagame-API: [Metagame-API](https://github.com/cientopolis/metagame-api/wiki/Instalacion-Metagame-API) 
-Módulo instalación Metagame-Frontend: [Metagame-Frontend](https://github.com/cientopolis/metagame-frontend/wiki/Instalacion-Metagame-Frontend)
-Módulo instalación Metagame-BusListener:[Metagame-BusListener](https://github.com/cientopolis/metagame-bus/wiki/Instalacion-Metagame-BusListener)
+* Módulo instalación Metagame-API: [Metagame-API](https://github.com/cientopolis/metagame-api/wiki/Instalacion-Metagame-API) 
+* Módulo instalación Metagame-Frontend: [Metagame-Frontend](https://github.com/cientopolis/metagame-frontend/wiki/Instalacion-Metagame-Frontend)
+* Módulo instalación Metagame-BusListener:[Metagame-BusListener](https://github.com/cientopolis/metagame-bus/wiki/Instalacion-Metagame-BusListener)
