@@ -1,0 +1,11 @@
+# Formas de instalación de Metagame
+
+## Instalación simple
+En el caso de querer integrar Metagame en una iniciativa de Ciencia Ciudadana o simplemente probar su funcionamiento, sólo basta con instalar Metagame-API e interactuar con los endpoints. El módulo de isntalación de Metagame-API se encuentra definido más adelante.
+
+## Instalación con componente visual para monitoreo
+Como complemento a Metagame-API se implementó un módulo visual llamado: Metagame- Frontend para efectuar monitoreo en tiempo real de la actividad en Metagame y de sus jugadores. Para este tipo de instalación se recomienda instalar los módulos de Metagame-API y Metagame-Frontend especificados más adelante.
+
+ 
+## Instalación e integración en arquitectura Kafka (Instalación completa)
+En caso de que la arquitectura de la iniciativa de Ciencia Ciudadana se encuentre implementada bajo los lineamientos de Apache Kafka2, se implementó un módulo para la integración de Metagame en la arquitectura definida. Se recomienda para este tipo de instalación, instalar los tres módulos de Metagame definidos al final de esta página.
