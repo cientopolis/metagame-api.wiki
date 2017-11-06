@@ -35,7 +35,7 @@ Hay que tener en cuenta que para utilizar la API de Metagame, en cada pedido hay
 En la secuencia de instalación del inciso previo se creó una base de datos con el nombre de DATABASE_NAME (Indicado en application.yml). 
 Con el único propósito de pruebas, se creó en la tabla projects por defecto un proyecto llamado cientópolis con un token_value por defecto para comenzar a utilizar la aplicación. Por lo tanto, en cada request deberá enviarse en el header HTTP de Authorization el token de la siguiente manera:
 ```
-     Token token= “tk3nd3ej3mp106fbjhda789123”
+     Token token="tk3nd3ej3mp106fbjhda789123"
 ```
 NOTA: Se recomienda eliminar el token creado por defecto o cambiarlo en un ambiente de producción.
 Una vez, adjuntado en cada request el token HTTP se puede interactuar con la API, y consultar, por ejemplo, los jugadores de Metagame:
