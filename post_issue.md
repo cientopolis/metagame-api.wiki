@@ -1,5 +1,5 @@
 ## Grant Badge to Player
-> Creates a new player into Metagame.
+> Grants a new badge to a player. In case the player already has the badge, the badge is not granted.
 
 #### URL
 ``` POST /issues ```
