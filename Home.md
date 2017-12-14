@@ -6,5 +6,7 @@
 
 ## [Records](records)
 
+## [Issuing](issues)
+
 ## [Statistics](statistics)
 
